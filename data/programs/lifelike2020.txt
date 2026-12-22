@@ -1,0 +1,12 @@
+# LIFELIKE 2020 (8th LIFELIKE), held with ALIFE 2020
+# source: https://ceur-ws.org/Vol-3007/; https://dblp.org/rec/conf/lifelike/Hamann21; https://dblp.org/rec/conf/lifelike/Mammen21; https://dblp.org/rec/conf/lifelike/RosenbauerSH21; https://dblp.org/rec/conf/lifelike/StrathearnM21; https://dblp.org/rec/conf/lifelike/BellmanT21 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Anthony Stein {Anthony Stein Dblpbegxficf} [organizer]; Sven Tomforde {Sven Tomforde Dblpfixdiab} [organizer]; Jean Botev {Jean Botev Dblpfdxdcjf} [organizer]; Peter Lewis {Peter Lewis Dblpcexeeia} [organizer]
+@session Invited talks | 
+@keynote Designing Robot Swarms and Bio-hybrid Systems for Adaptivity and Robustness | Heiko Hamann {Heiko Hamann Dblpcgxebee}
+@session Papers | 
+Motivating Interactive Self-Organisation | Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}
+A Germinal Centre Artificial Immune System for Software Test Suite Reduction | Lukas Rosenbauer {Lukas Rosenbauer Dblpcfixegfe}; Anthony Stein {Anthony Stein Dblpbegxficf}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+The Multimodal Turing Test for Realistic Humanoid Robots with Embodied Artificial Intelligence | Carl Strathearn {Carl Strathearn Dblpchbxgagi}; Minhua Ma {Minhua Ma Dblpaexfhjj}
+Lifelike Systems Need Some Kind of a Skin: First Thoughts on Cyberskin Capabilities | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}

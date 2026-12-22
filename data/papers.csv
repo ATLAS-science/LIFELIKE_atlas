@@ -1,0 +1,78 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Papers,,,,lifelike2013.txt
+1,2013,paper,A Concept for Securing Cyber-Physical Systems with Organic Computing Techniques,Jörg Hähner; Stefan Rudolph; Sven Tomforde; Dominik Fisch; Bernhard Sick; Nils Kopal; Arno Wacker,Papers,,lifelike2013.txt
+1,2013,paper,Solving Distributed Dynamic Optimization Problems in Self-optimizing Systems by Approximating the Interaction between Agents,Sebastian Niemann; Christian Müller-Schloer; Mathias Pacher,Papers,,lifelike2013.txt
+1,2013,paper,Function Based Benchmarks to Abstract Parallel Hardware and Predict Efficient Code Partitioning,Ioannis Zgeras; Jürgen Brehm; Mark Akselrod,Papers,,lifelike2013.txt
+2,2014,session,Papers,,,,lifelike2014.txt
+2,2014,paper,Robust Scheduling in a Self-Organizing Hierarchy of Autonomous Virtual Power Plants,Gerrit Anders; Alexander Schiendorfer; Jan-Philipp Steghöfer; Wolfgang Reif,Papers,,lifelike2014.txt
+2,2014,paper,Reflection Processes Help Integrate Simultaneous Self-Optimization Processes,Kirstie L. Bellman; Christopher Landauer,Papers,,lifelike2014.txt
+2,2014,paper,Simultaneous Self-Configuration with Multiple Managers for Organic Computing Systems,Nizar Msadek; Rolf Kiefhaber; Theo Ungerer,Papers,,lifelike2014.txt
+2,2014,paper,Engineering and Mastering Interwoven Systems,Sven Tomforde; Jörg Hähner; Hella Seebach; Wolfgang Reif; Bernhard Sick; Arno Wacker; Ingo Scholtes,Papers,,lifelike2014.txt
+3,2015,session,Papers,,,,lifelike2015.txt
+3,2015,paper,Measuring Self-Organisation in Distributed Systems by External Observation,Jan Kantert; Sven Tomforde; Christian Müller-Schloer,Papers,,lifelike2015.txt
+3,2015,paper,A Systematic Study on Forecasting of Traffic Flows with Artificial Neural Networks,Matthias Sommer; Sven Tomforde; Jörg Hähner,Papers,,lifelike2015.txt
+3,2015,paper,Active Learning for Abstract Models of Collectives,Alexander Schiendorfer; Christoph Lassner; Gerrit Anders; Wolfgang Reif; Rainer Lienhart,Papers,,lifelike2015.txt
+3,2015,paper,An Online Influence Detection Algorithm for Organic Computing Systems,Stefan Rudolph; Sven Tomforde; Bernhard Sick; Henner Heck; Arno Wacker; Jörg Hähner,Papers,,lifelike2015.txt
+3,2015,paper,Adaptive Channel Selection for Interference Reduction in Wireless Sensor Networks,Georg von Zengen; Felix Büsching; Wolf-Bastian Pöttner; Lars C. Wolf,Papers,,lifelike2015.txt
+3,2015,paper,A Mechanism for Minimizing Trust Conflicts in Organic Computing Systems,Nizar Msadek; Alexander Stegmeier; Rolf Kiefhaber; Theo Ungerer,Papers,,lifelike2015.txt
+3,2015,paper,"Public Space Ambient Intelligence Systems: Benefits, Approaches and Challenges",Adnan Al-Anbuky; Stefan Rudolph; Sven Tomforde; Jörg Hähner,Papers,,lifelike2015.txt
+3,2015,paper,Runtime Self-Integration as Key Challenge for Mastering Interwoven Systems,Jörg Hähner; Uwe Brinkschulte; Paul Lukowicz; Sanaz Mostaghim; Bernhard Sick; Sven Tomforde,Papers,,lifelike2015.txt
+4,2016,session,Papers,,,,lifelike2016.txt
+4,2016,paper,Measuring Self-Organisation Processes in Smart Camera Networks,Stefan Rudolph; Jan Kantert; Uwe Jänen; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,Papers,,lifelike2016.txt
+4,2016,paper,From Active Learning to Dedicated Collaborative Interactive Learning,Adrian Calma; Jan Marco Leimeister; Paul Lukowicz; Sarah Oeste-Reiß; Tobias Reitmaier; Albrecht Schmidt; Bernhard Sick; Gerd Stumme; Anna Katharina Zweig,Papers,,lifelike2016.txt
+4,2016,paper,Combining Trust and ETX to Provide Robust Wireless Sensor Networks,Jan Kantert; Florian Reinhard; Georg von Zengen; Sven Tomforde; Susanne Weber; Lars C. Wolf; Christian Müller-Schloer,Papers,,lifelike2016.txt
+4,2016,paper,Multi-k-Resilience in Distributed Adaptive Cyber-Physical Systems,Henner Heck; Christian Gruhl; Stefan Rudolph; Arno Wacker; Bernhard Sick; Jörg Hähner,Papers,,lifelike2016.txt
+4,2016,paper,Towards an Algorithm and Communication Cost Model for the Parallel Particle Swarm Optimization,Romeo Shuka; Sebastian Niemann; Jürgen Brehm; Christian Müller-Schloer,Papers,,lifelike2016.txt
+4,2016,paper,Know thyselves – Computational Self-Reflection in Collective Technical Systems,Jörg Hähner; Sebastian von Mammen; Sabine Timpf; Sven Tomforde; Bernhard Sick; Kurt Geihs; Thilo Goeble; Gerrit Hornung; Gerd Stumme,Papers,,lifelike2016.txt
+5,2017,session,Papers,,,,lifelike2017.txt
+5,2017,paper,Towards Discovering Delayed Mutual Influences in Organic Computing Systems,Stefan Rudolph; Rainer Hihn; Jörg Hähner; Sven Tomforde,Papers,,lifelike2017.txt
+5,2017,paper,Incentive-oriented Task Assignment in Holonic Organic Systems,Jan Kantert; Christian Müller-Schloer; Sven Tomforde; Ada Diaconescu,Papers,,lifelike2017.txt
+5,2017,paper,Bottom-Up Norm Creation in Open Distributed Computing Grids by Means of eXtended Classifier Systems,Sarah Edenhofer; Youssef Madkour; Anthony Stein; Christopher Stifter; Jörg Hähner,Papers,,lifelike2017.txt
+5,2017,paper,Task-Allocation in a hierarchical network topology by means of an organic middleware,Andreas Lund; Mathias Pacher; Uwe Brinkschulte,Papers,,lifelike2017.txt
+5,2017,paper,Pick Again: Self-Adaptive Warehouse Commissioning,Oliver Meisch; Gerben Peet; Stefan Rudolph; Jörg Hähner; Sebastian von Mammen,Papers,,lifelike2017.txt
+5,2017,paper,A Concept for Intelligent Collaborative Network Intrusion Detection,Christian Gruhl; Henner Heck; Bernhard Sick; Arno Wacker; Sven Tomforde; Frank Beer; Ulrich Buehler,Papers,,lifelike2017.txt
+5,2017,paper,A Concept for Self-adapting and Self-learning Traffic Offloading in Cellular Networks,Sven Tomforde; Christian Gruhl; Jörg Hähner,Papers,,lifelike2017.txt
+6,2018,session,Organizers,,,,lifelike2018.txt
+6,2018,talk,Organizing committee,Anthony Stein (organizer); Sven Tomforde (organizer); Jean Botev (organizer); Jörg Hähner (organizer),Organizers,,lifelike2018.txt
+6,2018,session,Papers,,,,lifelike2018.txt
+6,2018,paper,Self-integrating Organic Control Systems: from Crayfish to Smart Homes,Ada Diaconescu; Pempe Mata; Kirstie L. Bellman,Papers,,lifelike2018.txt
+6,2018,paper,Toward an Organic Computing Approach to Automated Design of Processing Pipelines,Anthony Stein; Andreas Margraf; Jürgen Moroskow; Steffen Geinitz; Jörg Hähner,Papers,,lifelike2018.txt
+6,2018,paper,A Concept for Productivity Tracking based on Collaborative Interactive Learning Techniques,Adrian Calma; Jochen Kuhn; Jan Marco Leimeister; Paul Lukowicz; Sarah Oeste-Reiß; Albrecht Schmidt; Bernhard Sick; Gerd Stumme; Sven Tomforde; Anna Katharina Zweig,Papers,,lifelike2018.txt
+6,2018,paper,A Rule-Based Approach for Self-Optimisation in Autonomic EHealth Systems,Gilles Irénée Fernand Neyens; Denis Zampunieris,Papers,,lifelike2018.txt
+6,2018,paper,Towards Proactive Health-enabling Living Environments: Simulation-based Study and Research Challenges,Sven Tomforde; Tobias Dehling; Reinhold Haux; Denis Huseljic; Daniel Kottke; Jonas Scheerbaum; Bernhard Sick; Ali Sunyaev; Klaus-Hendrik Wolf,Papers,,lifelike2018.txt
+7,2019,session,Papers,,,,lifelike2019.txt
+7,2019,paper,Parallel Chemical Reaction Optimisation for the Utilisation in Intelligent RNA Prediction Systems,Helena Stegherr; Anthony Stein; Jörg Hähner,Papers,,lifelike2019.txt
+7,2019,paper,Multi-objective Optimisation in Hybrid Collaborating Adaptive Systems,Veronika Lesch; Christian Krupitzer; Sven Tomforde,Papers,,lifelike2019.txt
+7,2019,paper,A self-aware systems approach for interoperability in IoT ecosystems,Denis Kramer; Jörg Hähner,Papers,,lifelike2019.txt
+7,2019,paper,Explicit Consideration of Resilience in Organic Computing Design Processes,Sven Tomforde; Patrick Gelhausen; Christian Gruhl; Ivo Häring; Bernhard Sick,Papers,,lifelike2019.txt
+7,2019,paper,Towards Physical Disturbance Robustness in Organic Computing Systems using MOMDPs,Markus Görlich; Anthony Stein; Jörg Hähner,Papers,,lifelike2019.txt
+8,2020,session,Organizers,,,,lifelike2020.txt
+8,2020,talk,Organizing committee,Anthony Stein (organizer); Sven Tomforde (organizer); Jean Botev (organizer); Peter Lewis (organizer),Organizers,,lifelike2020.txt
+8,2020,session,Invited talks,,,,lifelike2020.txt
+8,2020,keynote,Designing Robot Swarms and Bio-hybrid Systems for Adaptivity and Robustness,Heiko Hamann,Invited talks,,lifelike2020.txt
+8,2020,session,Papers,,,,lifelike2020.txt
+8,2020,paper,Motivating Interactive Self-Organisation,Sebastian von Mammen,Papers,,lifelike2020.txt
+8,2020,paper,A Germinal Centre Artificial Immune System for Software Test Suite Reduction,Lukas Rosenbauer; Anthony Stein; Jörg Hähner,Papers,,lifelike2020.txt
+8,2020,paper,The Multimodal Turing Test for Realistic Humanoid Robots with Embodied Artificial Intelligence,Carl Strathearn; Minhua Ma,Papers,,lifelike2020.txt
+8,2020,paper,Lifelike Systems Need Some Kind of a Skin: First Thoughts on Cyberskin Capabilities,Kirstie L. Bellman; Sven Tomforde,Papers,,lifelike2020.txt
+9,2021,session,Organizers,,,,lifelike2021.txt
+9,2021,talk,Organizing committee,Anthony Stein (organizer); Sven Tomforde (organizer); Jean Botev (organizer); Peter Lewis (organizer),Organizers,,lifelike2021.txt
+9,2021,session,Invited talks,,,,lifelike2021.txt
+9,2021,keynote,"Sharks, Zombies and Volleyball: Lessons from the Evolutionary Computation Bestiary",Felipe Campelo,Invited talks,,lifelike2021.txt
+9,2021,session,Papers,,,,lifelike2021.txt
+9,2021,paper,"Sharks, Zombies and Volleyball: Lessons from the Evolutionary Computation Bestiary",Felipe Campelo; Claus Aranha,Papers,,lifelike2021.txt
+9,2021,paper,Lifelike Computing Systems,Anthony Stein; Sven Tomforde; Jean Botev; Peter Lewis,Papers,,lifelike2021.txt
+9,2021,paper,Analysing Metaheuristic Components,Helena Stegherr; Jörg Hähner,Papers,,lifelike2021.txt
+9,2021,paper,What I Want in a (Computational) Partner,Christopher Landauer,Papers,,lifelike2021.txt
+9,2021,paper,Learning Classifier Systems for Self-Explaining Socio-Technical-Systems,Michael Heider; Richard Nordsieck; Jörg Hähner,Papers,,lifelike2021.txt
+9,2021,paper,A Concept for Self-Explanation of Macro-Level Behaviourin Lifelike Computing Systems,Martin Goller; Sven Tomforde,Papers,,lifelike2021.txt
+10,2022,session,Organizers,,,,lifelike2022.txt
+10,2022,talk,Organizing committee,Anthony Stein (organizer); Sven Tomforde (organizer); Jean Botev (organizer); Peter Lewis (organizer),Organizers,,lifelike2022.txt
+10,2022,session,Papers,,,,lifelike2022.txt
+10,2022,paper,Overcoming Dynamicity with Plasticity: Neuromodulation for Lifelike Systems,Chloe M. Barnes; Anikó Ekárt; Kai Olav Ellefsen; Kyrre Glette; Peter Lewis; Jim Tørresen,Papers,,lifelike2022.txt
+10,2022,paper,Lifelikeness is in the eye of the beholder: demographics of deepfake detection and their impacts on online social networks,Juniper L. Lovato; Laurent Hébert-Dufresne; Jonathan St-Onge; Gabriela Salazar Lopez; Sean P. Rogers; Randall Harp; Ijaz Ul Haq; Jeremiah Onaolapo,Papers,,lifelike2022.txt
+10,2022,paper,Collaborative Systems: Learning and Working Together,Lukas Esterle,Papers,,lifelike2022.txt
+10,2022,paper,Development of Brando: a robotic dog capable of expressing emotions,Carolina Padilla Velasco; Marco Antonio Martínez Cano; Rupendra Raavi; Patrick C. K. Hung,Papers,,lifelike2022.txt
+10,2022,paper,Learning Classifier Systems as Recommender Systems,Sooraj K. Babu; Sebastian von Mammen,Papers,,lifelike2022.txt
+10,2022,paper,Towards XCSF-based Identification of Physical Disturbances,Markus Görlich-Bucher; Jörg Hähner,Papers,,lifelike2022.txt
+10,2022,paper,The Next Step in the Evolution of Artificial DNA: the Abstract ADNA,Aleksey Koschowoj; Mathias Pacher; Uwe Brinkschulte,Papers,,lifelike2022.txt

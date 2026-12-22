@@ -1,0 +1,11 @@
+# LIFELIKE 2017 (5th LIFELIKE), held with ARCS 2017
+# source: https://www.vde-verlag.de/proceedings-de/564395006.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Towards Discovering Delayed Mutual Influences in Organic Computing Systems | Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Rainer Hihn {Rainer Hihn Dblpbhhxhdej}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Incentive-oriented Task Assignment in Holonic Organic Systems | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Bottom-Up Norm Creation in Open Distributed Computing Grids by Means of eXtended Classifier Systems | Sarah Edenhofer {Sarah Edenhofer Dblpbcgxbaad}; Youssef Madkour {Youssef Madkour Dblpbjjxdjig}; Anthony Stein {Anthony Stein Dblpbegxficf}; Christopher Stifter {Christopher Stifter Dblpbgixcicd}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Task-Allocation in a hierarchical network topology by means of an organic middleware | Andreas Lund {Andreas Lund Dblpbhxefcdyb}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+Pick Again: Self-Adaptive Warehouse Commissioning | Oliver Meisch {Oliver Meisch Dblpcahxegad}; Gerben Peet; Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}
+A Concept for Intelligent Collaborative Network Intrusion Detection | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Henner Heck {Henner Heck Dblpbiaxfijg}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Arno Wacker {Arno Wacker Dblpcjxcjii}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Frank Beer {Frank Beer Dblpbjxieha}; Ulrich Buehler {Ulrich Buehler Dblpbcdxefbe}
+A Concept for Self-adapting and Self-learning Traffic Offloading in Cellular Networks | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Jörg Hähner {Jörg Hähner Dblpejxefid}

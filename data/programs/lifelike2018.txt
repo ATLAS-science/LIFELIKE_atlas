@@ -1,0 +1,11 @@
+# LIFELIKE 2018 (6th LIFELIKE), held with ARCS 2018
+# source: https://www.vde-verlag.de/books/454559/arcs-2018.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Anthony Stein {Anthony Stein Dblpbegxficf} [organizer]; Sven Tomforde {Sven Tomforde Dblpfixdiab} [organizer]; Jean Botev {Jean Botev Dblpfdxdcjf} [organizer]; Jörg Hähner {Jörg Hähner Dblpejxefid} [organizer]
+@session Papers | 
+Self-integrating Organic Control Systems: from Crayfish to Smart Homes | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Pempe Mata; Kirstie Bellman {Kirstie L. Bellman Dblpifxgajf}
+Toward an Organic Computing Approach to Automated Design of Processing Pipelines | Anthony Stein {Anthony Stein Dblpbegxficf}; Andreas Margraf {Andreas Margraf Dblpcbdxbhhh}; Jürgen Moroskow; Steffen Geinitz {Steffen Geinitz Dblpcbdxbhff}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+A Concept for Productivity Tracking based on Collaborative Interactive Learning Techniques | Adrian Calma {Adrian Calma Dblpbfcxhhfh}; Jochen Kuhn {Jochen Kuhn Dblpbfbxaccg}; Jan Marco Leimeister {Jan Marco Leimeister Dblphexcgbj}; Paul Lukowicz {Paul Lukowicz Dblplxpaullukowicz}; Sarah Oeste-Reiß {Sarah Oeste-Reiß Dblphaxbbdce}; Albrecht Schmidt {Albrecht Schmidt Dblpsxalbrechtschmidtb}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Gerd Stumme {Gerd Stumme Dblpsxgerdstumme}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Anna Katharina Zweig {Anna Katharina Zweig Dblplxkatharinaannalehmann}
+A Rule-Based Approach for Self-Optimisation in Autonomic EHealth Systems | Gilles Irénée Fernand Neyens; Denis Zampunieris {Denis Zampunieris Dblpedxfiad}
+Towards Proactive Health-enabling Living Environments: Simulation-based Study and Research Challenges | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Tobias Dehling {Tobias Dehling Dblpbcfxahdb}; Reinhold Haux {Reinhold Haux Dblphxreinholdhaux}; Denis Huseljic {Denis Huseljic Dblpcagxdcgf}; Daniel Kottke {Daniel Kottke Dblpbfaxgaec}; Jonas Scheerbaum; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Ali Sunyaev {Ali Sunyaev Dblpcexhaca}; Klaus-Hendrik Wolf {Klaus-Hendrik Wolf Dblpffxhhf}
