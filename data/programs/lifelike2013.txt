@@ -1,0 +1,7 @@
+# LIFELIKE 2013 (1st LIFELIKE), held with ARCS 2013
+# source: http://www.vde-verlag.de/buecher/563492/arcs-2013.html; https://dblp.org/rec/conf/arcs/HahnerRTFSKW13; https://dblp.org/rec/conf/arcs/NiemannMP13; https://dblp.org/rec/conf/arcs/ZgerasBA13 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+A Concept for Securing Cyber-Physical Systems with Organic Computing Techniques | Jörg Hähner {Jörg Hähner Dblpejxefid}; Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Dominik Fisch {Dominik Fisch Dblpfcxiadb}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Nils Kopal {Nils Kopal Dblpbcjxhdbc}; Arno Wacker {Arno Wacker Dblpcjxcjii}
+Solving Distributed Dynamic Optimization Problems in Self-optimizing Systems by Approximating the Interaction between Agents | Sebastian Niemann {Sebastian Niemann Dblpbcjxhdjf}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Mathias Pacher {Mathias Pacher Dblphexfgdd}
+Function Based Benchmarks to Abstract Parallel Hardware and Predict Efficient Code Partitioning | Ioannis Zgeras {Ioannis Zgeras Dblpicxihcf}; Jürgen Brehm {Jürgen Brehm Dblpffxfhdc}; Mark Akselrod {Mark Akselrod Dblpbcjxhecd}

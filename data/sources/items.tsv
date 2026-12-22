@@ -1,0 +1,79 @@
+# One row per programme item of LIFELIKE (SAOS). Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Papers		http://www.vde-verlag.de/buecher/563492/arcs-2013.html
+2013	paper	A Concept for Securing Cyber-Physical Systems with Organic Computing Techniques	Jörg Hähner#49/4583;Stefan Rudolph#35/10781;Sven Tomforde#58/3801;Dominik Fisch#52/8031;Bernhard Sick#21/4593;Nils Kopal#129/7312;Arno Wacker#29/2988	https://dblp.org/rec/conf/arcs/HahnerRTFSKW13
+2013	paper	Solving Distributed Dynamic Optimization Problems in Self-optimizing Systems by Approximating the Interaction between Agents	Sebastian Niemann#129/7395;Christian Müller-Schloer#35/873;Mathias Pacher#74/5633	https://dblp.org/rec/conf/arcs/NiemannMP13
+2013	paper	Function Based Benchmarks to Abstract Parallel Hardware and Predict Efficient Code Partitioning	Ioannis Zgeras#82/8725;Jürgen Brehm#55/5732;Mark Akselrod#129/7423	https://dblp.org/rec/conf/arcs/ZgerasBA13
+2014	session	Papers		https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+2014	paper	Robust Scheduling in a Self-Organizing Hierarchy of Autonomous Virtual Power Plants	Gerrit Anders#41/10942;Alexander Schiendorfer#138/0648;Jan-Philipp Steghöfer#16/7127;Wolfgang Reif#r/WolfgangReif	https://dblp.org/rec/conf/arcs/AndersSSR14
+2014	paper	Reflection Processes Help Integrate Simultaneous Self-Optimization Processes	Kirstie L. Bellman#85/6095;Christopher Landauer#32/145	https://dblp.org/rec/conf/arcs/BellmanL14
+2014	paper	Simultaneous Self-Configuration with Multiple Managers for Organic Computing Systems	Nizar Msadek#140/8542;Rolf Kiefhaber#80/8725;Theo Ungerer#u/TheoUngerer	https://dblp.org/rec/conf/arcs/MsadekKU14
+2014	paper	Engineering and Mastering Interwoven Systems	Sven Tomforde#58/3801;Jörg Hähner#49/4583;Hella Seebach#222/0440;Wolfgang Reif#r/WolfgangReif;Bernhard Sick#21/4593;Arno Wacker#29/2988;Ingo Scholtes#s/IngoScholtes	https://dblp.org/rec/conf/arcs/TomfordeHSRSWS14
+2015	session	Papers		https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	Measuring Self-Organisation in Distributed Systems by External Observation	Jan Kantert#141/6046;Sven Tomforde#58/3801;Christian Müller-Schloer#35/873	https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	A Systematic Study on Forecasting of Traffic Flows with Artificial Neural Networks	Matthias Sommer#128/9425;Sven Tomforde#58/3801;Jörg Hähner#49/4583	https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	Active Learning for Abstract Models of Collectives	Alexander Schiendorfer#138/0648;Christoph Lassner#144/3202;Gerrit Anders#41/10942;Wolfgang Reif#r/WolfgangReif;Rainer Lienhart#l/RainerLienhart	https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	An Online Influence Detection Algorithm for Organic Computing Systems	Stefan Rudolph#35/10781;Sven Tomforde#58/3801;Bernhard Sick#21/4593;Henner Heck#180/5896;Arno Wacker#29/2988;Jörg Hähner#49/4583	https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	Adaptive Channel Selection for Interference Reduction in Wireless Sensor Networks	Georg von Zengen#02/10076;Felix Büsching#38/10522;Wolf-Bastian Pöttner#85/1192;Lars C. Wolf#w/LarsCWolf	https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	A Mechanism for Minimizing Trust Conflicts in Organic Computing Systems	Nizar Msadek#140/8542;Alexander Stegmeier#184/0433;Rolf Kiefhaber#80/8725;Theo Ungerer#u/TheoUngerer	https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	Public Space Ambient Intelligence Systems: Benefits, Approaches and Challenges	Adnan Al-Anbuky#81/2274;Stefan Rudolph#35/10781;Sven Tomforde#58/3801;Jörg Hähner#49/4583	https://www.vde-verlag.de/proceedings-de/563657008.html
+2015	paper	Runtime Self-Integration as Key Challenge for Mastering Interwoven Systems	Jörg Hähner#49/4583;Uwe Brinkschulte#05/3396;Paul Lukowicz#l/PaulLukowicz;Sanaz Mostaghim#98/6780;Bernhard Sick#21/4593;Sven Tomforde#58/3801	https://www.vde-verlag.de/proceedings-de/563657008.html
+2016	session	Papers		https://www.vde-verlag.de/proceedings-de/564157014.html
+2016	paper	Measuring Self-Organisation Processes in Smart Camera Networks	Stefan Rudolph#35/10781;Jan Kantert#141/6046;Uwe Jänen#25/7924;Sven Tomforde#58/3801;Jörg Hähner#49/4583;Christian Müller-Schloer#35/873	https://www.vde-verlag.de/proceedings-de/564157014.html
+2016	paper	From Active Learning to Dedicated Collaborative Interactive Learning	Adrian Calma#152/7757;Jan Marco Leimeister#74/2619;Paul Lukowicz#l/PaulLukowicz;Sarah Oeste-Reiß#70/11324;Tobias Reitmaier#59/8462;Albrecht Schmidt#s/AlbrechtSchmidt1;Bernhard Sick#21/4593;Gerd Stumme#s/GerdStumme;Katharina Anna Zweig#l/KatharinaAnnaLehmann	https://www.vde-verlag.de/proceedings-de/564157014.html
+2016	paper	Combining Trust and ETX to Provide Robust Wireless Sensor Networks	Jan Kantert#141/6046;Florian Reinhard#245/4015;Georg von Zengen#02/10076;Sven Tomforde#58/3801;Susanne Weber#144/5255;Lars Wolf#w/LarsCWolf;Christian Müller-Schloer#35/873	https://www.vde-verlag.de/proceedings-de/564157014.html
+2016	paper	Multi-k-Resilience in Distributed Adaptive Cyber-Physical Systems	Henner Heck#180/5896;Christian Gruhl#160/0962;Stefan Rudolph#35/10781;Arno Wacker#29/2988;Bernhard Sick#21/4593;Jörg Hähner#49/4583	https://www.vde-verlag.de/proceedings-de/564157014.html
+2016	paper	Towards an Algorithm and Communication Cost Model for the Parallel Particle Swarm Optimization	Romeo Shuka#240/7732;Sebastian Niemann#129/7395;Jürgen Brehm#55/5732;Christian Müller-Schloer#35/873	https://www.vde-verlag.de/proceedings-de/564157014.html
+2016	paper	"Know thyselves" – Computational Self-Reflection in Collective Technical Systems	Jörg Hähner#49/4583;Sebastian von Mammen#46/1264;Sabine Timpf#27/643;Sven Tomforde#58/3801;Bernhard Sick#21/4593;Kurt Geihs#g/KurtGeihs;Thilo Goeble#221/6948;Gerrit Hornung#30/1501;Gerd Stumme#s/GerdStumme	https://www.vde-verlag.de/proceedings-de/564157014.html
+2017	session	Papers		https://www.vde-verlag.de/proceedings-de/564395006.html
+2017	paper	Towards Discovering Delayed Mutual Influences in Organic Computing Systems	Stefan Rudolph#35/10781;Rainer Hihn#177/7349;Jörg Hähner#49/4583;Sven Tomforde#58/3801	https://www.vde-verlag.de/proceedings-de/564395006.html
+2017	paper	Incentive-oriented Task Assignment in Holonic Organic Systems	Jan Kantert#141/6046;Christian Müller-Schloer#35/873;Sven Tomforde#58/3801;Ada Diaconescu#75/1461	https://www.vde-verlag.de/proceedings-de/564395006.html
+2017	paper	Bottom-Up Norm Creation in Open Distributed Computing Grids by Means of eXtended Classifier Systems	Sarah Edenhofer#126/1003;Youssef Madkour#199/3986;Anthony Stein#146/5825;Christopher Stifter#168/2823;Jörg Hähner#49/4583	https://www.vde-verlag.de/proceedings-de/564395006.html
+2017	paper	Task-Allocation in a hierarchical network topology by means of an organic middleware	Andreas Lund#17/4523-1;Mathias Pacher#74/5633;Uwe Brinkschulte#05/3396	https://www.vde-verlag.de/proceedings-de/564395006.html
+2017	paper	Pick Again: Self-Adaptive Warehouse Commissioning	Oliver Meisch#207/4603;Gerben Peet#;Stefan Rudolph#35/10781;Jörg Hähner#49/4583;Sebastian von Mammen#46/1264	https://www.vde-verlag.de/proceedings-de/564395006.html
+2017	paper	A Concept for Intelligent Collaborative Network Intrusion Detection	Christian Gruhl#160/0962;Henner Heck#180/5896;Bernhard Sick#21/4593;Arno Wacker#29/2988;Sven Tomforde#58/3801;Frank Beer#19/8470;Ulrich Buehler#123/4514	https://www.vde-verlag.de/proceedings-de/564395006.html
+2017	paper	A Concept for Self-adapting and Self-learning Traffic Offloading in Cellular Networks	Sven Tomforde#58/3801;Christian Gruhl#160/0962;Jörg Hähner#49/4583	https://www.vde-verlag.de/proceedings-de/564395006.html
+2018	session	Organizers		https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	talk	Organizing committee	Anthony Stein [organizer]#146/5825;Sven Tomforde [organizer]#58/3801;Jean Botev [organizer]#53/3295;Jörg Hähner [organizer]#49/4583	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	session	Papers		https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Self-integrating Organic Control Systems: from Crayfish to Smart Homes	Ada Diaconescu#75/1461;Pempe Mata#;Kirstie Bellman#85/6095	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Toward an Organic Computing Approach to Automated Design of Processing Pipelines	Anthony Stein#146/5825;Andreas Margraf#213/1777;Jürgen Moroskow#;Steffen Geinitz#213/1755;Jörg Hähner#49/4583	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	A Concept for Productivity Tracking based on Collaborative Interactive Learning Techniques	Adrian Calma#152/7757;Jochen Kuhn#151/0226;Jan Marco Leimeister#74/2619;Paul Lukowicz#l/PaulLukowicz;Sarah Oeste-Reiß#70/11324;Albrecht Schmidt#s/AlbrechtSchmidt1;Bernhard Sick#21/4593;Gerd Stumme#s/GerdStumme;Sven Tomforde#58/3801;Anna Katharina Zweig#l/KatharinaAnnaLehmann	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	A Rule-Based Approach for Self-Optimisation in Autonomic EHealth Systems	Gilles Irénée Fernand Neyens#;Denis Zampunieris#43/5803	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Towards Proactive Health-enabling Living Environments: Simulation-based Study and Research Challenges	Sven Tomforde#58/3801;Tobias Dehling#125/0731;Reinhold Haux#h/ReinholdHaux;Denis Huseljic#206/3265;Daniel Kottke#150/6042;Jonas Scheerbaum#;Bernhard Sick#21/4593;Ali Sunyaev#24/7020;Klaus-Hendrik Wolf#55/775	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2019	session	Papers		https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Parallel Chemical Reaction Optimisation for the Utilisation in Intelligent RNA Prediction Systems	Helena Stegherr#279/0749;Anthony Stein#146/5825;Jörg Hähner#49/4583	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Multi-objective Optimisation in Hybrid Collaborating Adaptive Systems	Veronika Lesch#217/7212;Christian Krupitzer#130/9715;Sven Tomforde#58/3801	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	A self-aware systems approach for interoperability in IoT ecosystems	Denis Kramer#193/9575;Jörg Hähner#49/4583	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Explicit Consideration of Resilience in Organic Computing Design Processes	Sven Tomforde#58/3801;Patrick Gelhausen#303/6936;Christian Gruhl#160/0962;Ivo Häring#118/8981;Bernhard Sick#21/4593	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Towards Physical Disturbance Robustness in Organic Computing Systems using MOMDPs	Markus Görlich#115/4480;Anthony Stein#146/5825;Jörg Hähner#49/4583	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2020	session	Organizers		https://ceur-ws.org/Vol-3007/
+2020	talk	Organizing committee	Anthony Stein [organizer]#146/5825;Sven Tomforde [organizer]#58/3801;Jean Botev [organizer]#53/3295;Peter Lewis [organizer]#24/4480	https://ceur-ws.org/Vol-3007/
+2020	session	Invited talks		https://ceur-ws.org/Vol-3007/
+2020	keynote	Designing Robot Swarms and Bio-hybrid Systems for Adaptivity and Robustness	Heiko Hamann#26/4144	https://dblp.org/rec/conf/lifelike/Hamann21
+2020	session	Papers		https://ceur-ws.org/Vol-3007/
+2020	paper	Motivating Interactive Self-Organisation	Sebastian von Mammen#46/1264	https://dblp.org/rec/conf/lifelike/Mammen21
+2020	paper	A Germinal Centre Artificial Immune System for Software Test Suite Reduction	Lukas Rosenbauer#258/4654;Anthony Stein#146/5825;Jörg Hähner#49/4583	https://dblp.org/rec/conf/lifelike/RosenbauerSH21
+2020	paper	The Multimodal Turing Test for Realistic Humanoid Robots with Embodied Artificial Intelligence	Carl Strathearn#271/6068;Minhua Ma#04/5799	https://dblp.org/rec/conf/lifelike/StrathearnM21
+2020	paper	Lifelike Systems Need Some Kind of a Skin: First Thoughts on Cyberskin Capabilities	Kirstie L. Bellman#85/6095;Sven Tomforde#58/3801	https://dblp.org/rec/conf/lifelike/BellmanT21
+2021	session	Organizers		https://ceur-ws.org/Vol-3007/
+2021	talk	Organizing committee	Anthony Stein [organizer]#146/5825;Sven Tomforde [organizer]#58/3801;Jean Botev [organizer]#53/3295;Peter Lewis [organizer]#24/4480	https://ceur-ws.org/Vol-3007/
+2021	session	Invited talks		https://ceur-ws.org/Vol-3007/
+2021	keynote	Sharks, Zombies and Volleyball: Lessons from the Evolutionary Computation Bestiary	Felipe Campelo#83/5666	https://ceur-ws.org/Vol-3007/
+2021	session	Papers		https://ceur-ws.org/Vol-3007/
+2021	paper	Sharks, Zombies and Volleyball: Lessons from the Evolutionary Computation Bestiary	Felipe Campelo#83/5666;Claus Aranha#127/1918	https://dblp.org/rec/conf/lifelike/CampeloA21
+2021	paper	Lifelike Computing Systems	Anthony Stein#146/5825;Sven Tomforde#58/3801;Jean Botev#53/3295;Peter R. Lewis#24/4480	https://dblp.org/rec/conf/lifelike/SteinTB021
+2021	paper	Analysing Metaheuristic Components	Helena Stegherr#279/0749;Jörg Hähner#49/4583	https://dblp.org/rec/conf/lifelike/StegherrH21
+2021	paper	What I Want in a (Computational) Partner	Christopher Landauer#32/145	https://dblp.org/rec/conf/lifelike/Landauer21
+2021	paper	Learning Classifier Systems for Self-Explaining Socio-Technical-Systems	Michael Heider#188/9548;Richard Nordsieck#249/0289;Jörg Hähner#49/4583	https://dblp.org/rec/conf/lifelike/HeiderNH21
+2021	paper	A Concept for Self-Explanation of Macro-Level Behaviourin Lifelike Computing Systems	Martin Goller#263/3309;Sven Tomforde#58/3801	https://dblp.org/rec/conf/lifelike/GollerT21
+2022	session	Organizers		https://ceur-ws.org/Vol-3461/
+2022	talk	Organizing committee	Anthony Stein [organizer]#146/5825;Sven Tomforde [organizer]#58/3801;Jean Botev [organizer]#53/3295;Peter Lewis [organizer]#24/4480	https://ceur-ws.org/Vol-3461/
+2022	session	Papers		https://ceur-ws.org/Vol-3461/
+2022	paper	Overcoming Dynamicity with Plasticity: Neuromodulation for Lifelike Systems	Chloe M. Barnes#246/3246;Anikó Ekárt#96/2780;Kai Olav Ellefsen#01/10086;Kyrre Glette#02/4167;Peter R. Lewis#24/4480;Jim Tørresen#06/2570	https://dblp.org/rec/conf/lifelike/BarnesEEG0T22
+2022	paper	Lifelikeness is in the eye of the beholder: demographics of deepfake detection and their impacts on online social networks	Juniper L. Lovato#322/6342;Laurent Hébert-Dufresne#57/9222;Jonathan St-Onge#308/1802;Gabriela Salazar Lopez#331/5420;Sean P. Rogers#331/5444;Randall Harp#268/6968;Ijaz Ul Haq#235/2180;Jeremiah Onaolapo#178/1987	https://dblp.org/rec/conf/lifelike/LovatoHSLRHHO22
+2022	paper	Collaborative Systems: Learning and Working Together	Lukas Esterle#19/10327	https://dblp.org/rec/conf/lifelike/Esterle22
+2022	paper	Development of Brando: a robotic dog capable of expressing emotions	Carolina Padilla Velasco#338/5542;Marco Antonio Martínez Cano#338/7273;Rupendra Raavi#355/0792;Patrick C. K. Hung#h/PCKHung	https://dblp.org/rec/conf/lifelike/VelascoCRH22
+2022	paper	Learning Classifier Systems as Recommender Systems	Sooraj K. Babu#193/5935;Sebastian von Mammen#46/1264	https://dblp.org/rec/conf/lifelike/BabuM22
+2022	paper	Towards XCSF-based Identification of Physical Disturbances	Markus Görlich-Bucher#252/8866;Jörg Hähner#49/4583	https://dblp.org/rec/conf/lifelike/Gorlich-BucherH22
+2022	paper	The Next Step in the Evolution of Artificial DNA: the Abstract ADNA	Aleksey Koschowoj#355/0774;Mathias Pacher#74/5633;Uwe Brinkschulte#05/3396	https://dblp.org/rec/conf/lifelike/KoschowojPB22

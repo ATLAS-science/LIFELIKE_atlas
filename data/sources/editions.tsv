@@ -1,0 +1,12 @@
+# One row per edition of LIFELIKE (SAOS). Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2013	1	arcs	February 19-22, 2013	Prague, Czech Republic	http://www.vde-verlag.de/buecher/563492/arcs-2013.html
+2	2014	2	arcs	February 25-28, 2014	Lübeck, Germany	https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+3	2015	3	arcs	March 24-27, 2015	Porto, Portugal	https://www.vde-verlag.de/proceedings-de/563657008.html
+4	2016	4	arcs	April 4-7, 2016	Nuremberg, Germany	https://www.vde-verlag.de/proceedings-de/564157014.html
+5	2017	5	arcs	April 3-6, 2017	Vienna, Austria	https://www.vde-verlag.de/proceedings-de/564395006.html
+6	2018	6	arcs	April 9-12, 2018	Braunschweig, Germany	https://www.vde-verlag.de/books/454559/arcs-2018.html
+7	2019	7	arcs	May 20-23, 2019	Copenhagen, Denmark	https://www.vde-verlag.de/books/564957/arcs-2019.html
+8	2020	8	alife	July 16, 2020	online	https://ceur-ws.org/Vol-3007/
+9	2021	9	alife	July 19, 2021	online	https://ceur-ws.org/Vol-3007/
+10	2022	10	alife	July 20, 2022	online	https://ceur-ws.org/Vol-3461/

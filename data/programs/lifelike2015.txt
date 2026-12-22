@@ -1,0 +1,12 @@
+# LIFELIKE 2015 (3rd LIFELIKE), held with ARCS 2015
+# source: https://www.vde-verlag.de/proceedings-de/563657008.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Measuring Self-Organisation in Distributed Systems by External Observation | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+A Systematic Study on Forecasting of Traffic Flows with Artificial Neural Networks | Matthias Sommer {Matthias Sommer Dblpbcixjecf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Active Learning for Abstract Models of Collectives | Alexander Schiendorfer {Alexander Schiendorfer Dblpbdixagei}; Christoph Lassner {Christoph Lassner Dblpbeexdcac}; Gerrit Anders {Gerrit Anders Dblpebxbajec}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}; Rainer Lienhart {Rainer Lienhart Dblplxrainerlienhart}
+An Online Influence Detection Algorithm for Organic Computing Systems | Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Henner Heck {Henner Heck Dblpbiaxfijg}; Arno Wacker {Arno Wacker Dblpcjxcjii}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Adaptive Channel Selection for Interference Reduction in Wireless Sensor Networks | Georg von Zengen {Georg von Zengen Dblpacxbaahg}; Felix Büsching {Felix Büsching Dblpdixbafcc}; Wolf-Bastian Pöttner {Wolf-Bastian Pöttner Dblpifxbbjc}; Lars C. Wolf {Lars C. Wolf Dblpwxlarscwolf}
+A Mechanism for Minimizing Trust Conflicts in Organic Computing Systems | Nizar Msadek {Nizar Msadek Dblpbeaxifec}; Alexander Stegmeier {Alexander Stegmeier Dblpbiexaedd}; Rolf Kiefhaber {Rolf Kiefhaber Dblpiaxihcf}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Public Space Ambient Intelligence Systems: Benefits, Approaches and Challenges | Adnan Al-Anbuky {Adnan Al-Anbuky Dblpibxcche}; Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Runtime Self-Integration as Key Challenge for Mastering Interwoven Systems | Jörg Hähner {Jörg Hähner Dblpejxefid}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; Paul Lukowicz {Paul Lukowicz Dblplxpaullukowicz}; Sanaz Mostaghim {Sanaz Mostaghim Dblpjixghia}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Sven Tomforde {Sven Tomforde Dblpfixdiab}

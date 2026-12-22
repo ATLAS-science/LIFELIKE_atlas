@@ -1,0 +1,14 @@
+# LIFELIKE 2021 (9th LIFELIKE), held with ALIFE 2021
+# source: https://ceur-ws.org/Vol-3007/; https://dblp.org/rec/conf/lifelike/CampeloA21; https://dblp.org/rec/conf/lifelike/SteinTB021; https://dblp.org/rec/conf/lifelike/StegherrH21; https://dblp.org/rec/conf/lifelike/Landauer21; https://dblp.org/rec/conf/lifelike/HeiderNH21; https://dblp.org/rec/conf/lifelike/GollerT21 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Anthony Stein {Anthony Stein Dblpbegxficf} [organizer]; Sven Tomforde {Sven Tomforde Dblpfixdiab} [organizer]; Jean Botev {Jean Botev Dblpfdxdcjf} [organizer]; Peter Lewis {Peter Lewis Dblpcexeeia} [organizer]
+@session Invited talks | 
+@keynote Sharks, Zombies and Volleyball: Lessons from the Evolutionary Computation Bestiary | Felipe Campelo {Felipe Campelo Dblpidxfggg}
+@session Papers | 
+Sharks, Zombies and Volleyball: Lessons from the Evolutionary Computation Bestiary | Felipe Campelo {Felipe Campelo Dblpidxfggg}; Claus Aranha {Claus Aranha Dblpbchxbjbi}
+Lifelike Computing Systems | Anthony Stein {Anthony Stein Dblpbegxficf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jean Botev {Jean Botev Dblpfdxdcjf}; Peter R. Lewis {Peter Lewis Dblpcexeeia}
+Analysing Metaheuristic Components | Helena Stegherr {Helena Stegherr Dblpchjxahej}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+What I Want in a (Computational) Partner | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Learning Classifier Systems for Self-Explaining Socio-Technical-Systems | Michael Heider {Michael Heider Dblpbiixjfei}; Richard Nordsieck {Richard Nordsieck Dblpcejxacij}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+A Concept for Self-Explanation of Macro-Level Behaviourin Lifelike Computing Systems | Martin Goller {Martin Goller Dblpcgdxddaj}; Sven Tomforde {Sven Tomforde Dblpfixdiab}

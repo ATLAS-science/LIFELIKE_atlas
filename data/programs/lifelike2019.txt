@@ -1,0 +1,9 @@
+# LIFELIKE 2019 (7th LIFELIKE), held with ARCS 2019
+# source: https://www.vde-verlag.de/books/564957/arcs-2019.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Parallel Chemical Reaction Optimisation for the Utilisation in Intelligent RNA Prediction Systems | Helena Stegherr {Helena Stegherr Dblpchjxahej}; Anthony Stein {Anthony Stein Dblpbegxficf}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Multi-objective Optimisation in Hybrid Collaborating Adaptive Systems | Veronika Lesch {Veronika Lesch Dblpcbhxhcbc}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+A self-aware systems approach for interoperability in IoT ecosystems | Denis Kramer {Denis Kramer Dblpbjdxjfhf}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Explicit Consideration of Resilience in Organic Computing Design Processes | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Patrick Gelhausen {Patrick Gelhausen Dblpdadxgjdg}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Ivo Häring {Ivo Häring Dblpbbixijib}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+Towards Physical Disturbance Robustness in Organic Computing Systems using MOMDPs | Markus Görlich {Markus Görlich Dblpbbfxeeia}; Anthony Stein {Anthony Stein Dblpbegxficf}; Jörg Hähner {Jörg Hähner Dblpejxefid}

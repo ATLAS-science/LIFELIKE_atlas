@@ -1,0 +1,13 @@
+# LIFELIKE 2022 (10th LIFELIKE), held with ALIFE 2022
+# source: https://ceur-ws.org/Vol-3461/; https://dblp.org/rec/conf/lifelike/BarnesEEG0T22; https://dblp.org/rec/conf/lifelike/LovatoHSLRHHO22; https://dblp.org/rec/conf/lifelike/Esterle22; https://dblp.org/rec/conf/lifelike/VelascoCRH22; https://dblp.org/rec/conf/lifelike/BabuM22; https://dblp.org/rec/conf/lifelike/Gorlich-BucherH22; https://dblp.org/rec/conf/lifelike/KoschowojPB22 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Anthony Stein {Anthony Stein Dblpbegxficf} [organizer]; Sven Tomforde {Sven Tomforde Dblpfixdiab} [organizer]; Jean Botev {Jean Botev Dblpfdxdcjf} [organizer]; Peter Lewis {Peter Lewis Dblpcexeeia} [organizer]
+@session Papers | 
+Overcoming Dynamicity with Plasticity: Neuromodulation for Lifelike Systems | Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}; Anikó Ekárt {Anikó Ekárt Dblpjgxchia}; Kai Olav Ellefsen {Kai Olav Ellefsen Dblpabxbaaig}; Kyrre Glette {Kyrre Glette Dblpacxebgh}; Peter R. Lewis {Peter Lewis Dblpcexeeia}; Jim Tørresen {Jim Tørresen Dblpagxcfha}
+Lifelikeness is in the eye of the beholder: demographics of deepfake detection and their impacts on online social networks | Juniper L. Lovato {Juniper L. Lovato Dblpdccxgdec}; Laurent Hébert-Dufresne {Laurent Hébert-Dufresne Dblpfhxjccc}; Jonathan St-Onge {Jonathan St-Onge Dblpdaixbiac}; Gabriela Salazar Lopez {Gabriela Salazar Lopez Dblpddbxfeca}; Sean P. Rogers {Sean P. Rogers Dblpddbxfeee}; Randall Harp {Randall Harp Dblpcgixgjgi}; Ijaz Ul Haq {Ijaz Ul Haq Dblpcdfxcbia}; Jeremiah Onaolapo {Jeremiah Onaolapo Dblpbhixbjih}
+Collaborative Systems: Learning and Working Together | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+Development of Brando: a robotic dog capable of expressing emotions | Carolina Padilla Velasco {Carolina Padilla Velasco Dblpddixffec}; Marco Antonio Martínez Cano {Marco Antonio Martínez Cano Dblpddixhchd}; Rupendra Raavi {Rupendra Raavi Dblpdffxahjc}; Patrick C. K. Hung {Patrick C. K. Hung Dblphxpckhung}
+Learning Classifier Systems as Recommender Systems | Sooraj K. Babu {Sooraj K. Babu Dblpbjdxfjdf}; Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}
+Towards XCSF-based Identification of Physical Disturbances | Markus Görlich-Bucher {Markus Görlich-Bucher Dblpcfcxiigg}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+The Next Step in the Evolution of Artificial DNA: the Abstract ADNA | Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}

@@ -1,0 +1,22 @@
+# Settings of the LIFELIKE (SAOS) atlas. Read by tools/build_atlas.py.
+id: lifelike
+short: "LIFELIKE (SAOS)"
+name: "Workshop on Lifelike Computing Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/LIFELIKE_atlas
+site: https://atlas-science.github.io/LIFELIKE_atlas/
+intro: >-
+  Every circle is a person who took part in LIFELIKE (SAOS), the Workshop on Lifelike Computing Systems:
+  a workshop on computers with some features of living beings: they learn, adapt and organize themselves. Until 2019 it was called SAOS, the Workshop on Self-Optimisation in Autonomic and Organic Computing Systems.
+  As SAOS it met with ARCS from 2013 to 2019; as LIFELIKE it meets with ALIFE, the conference on artificial life.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/, https://dblp.org/db/conf/lifelike/) and the lists of the publisher (VDE Verlag) and the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of most SAOS years.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
